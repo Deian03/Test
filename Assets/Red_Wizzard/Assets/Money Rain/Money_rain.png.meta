@@ -1,0 +1,354 @@
+fileFormatVersion: 2
+guid: 47e6de25d140e394d934bfc3d6b487cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6445058542791274290
+    second: Money_rain_0
+  - first:
+      213: 1874877436736960416
+    second: Money_rain_1
+  - first:
+      213: 4166125438516978837
+    second: Money_rain_2
+  - first:
+      213: -37525099177069790
+    second: Money_rain_3
+  - first:
+      213: 4000991895110423289
+    second: Money_rain_4
+  - first:
+      213: -250877368483648512
+    second: Money_rain_5
+  - first:
+      213: -4195612390363896450
+    second: Money_rain_6
+  - first:
+      213: -8138587391788362397
+    second: Money_rain_7
+  - first:
+      213: 7200283063103259910
+    second: Money_rain_8
+  - first:
+      213: -6230014483144593960
+    second: Money_rain_9
+  - first:
+      213: 8570154434381585324
+    second: Money_rain_10
+  - first:
+      213: -7255817303200835419
+    second: Money_rain_11
+  - first:
+      213: 2407746173592327627
+    second: Money_rain_12
+  - first:
+      213: -8010371866892169399
+    second: Money_rain_13
+  - first:
+      213: -5003270406903042477
+    second: Money_rain_14
+  - first:
+      213: -2902161024689619016
+    second: Money_rain_15
+  - first:
+      213: -9173154471589506933
+    second: Money_rain_16
+  - first:
+      213: 5660696985343918061
+    second: Money_rain_17
+  - first:
+      213: 413081249940031156
+    second: Money_rain_18
+  - first:
+      213: -8768917630384631369
+    second: Money_rain_19
+  - first:
+      213: -423449018592876137
+    second: Money_rain_20
+  - first:
+      213: 7131611844612963718
+    second: Money_rain_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Money_rain_9
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 567
+        width: 393
+        height: 658
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb120f4a5be57ec41a99faecfbf551d6
+      internalID: 176986268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Money_rain_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 593
+        width: 393
+        height: 658
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a5c29b7ff67ca44a029684b1fbd6a8
+      internalID: -1420940800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Money_rain_14
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 598
+        width: 393
+        height: 658
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f9cffbf2d652d47a622a39f6191e91
+      internalID: -289778892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Money_rain_16
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 550
+        width: 393
+        height: 658
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6239e69216465bd41b9d6a749760e6fd
+      internalID: 596131251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Money_rain_18
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 564
+        width: 393
+        height: 658
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 752974c1a5c76cf4bb680ab81882fe50
+      internalID: 885363599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Money_rain_21
+      rect:
+        serializedVersion: 2
+        x: 3357
+        y: 560
+        width: 393
+        height: 658
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8678f234a4d7d0469f5b98636b0cb53
+      internalID: -1699009873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6087840e2e7b9e24284ea73519939df5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":666.0,"y":1344.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Money_rain_0: -6445058542791274290
+      Money_rain_1: 1874877436736960416
+      Money_rain_10: -1951695766
+      Money_rain_11: -1216052052
+      Money_rain_12: 2036787008
+      Money_rain_13: -1420940800
+      Money_rain_14: -289778892
+      Money_rain_15: -1546988926
+      Money_rain_16: 596131251
+      Money_rain_17: 854376209
+      Money_rain_18: 885363599
+      Money_rain_19: 1908393589
+      Money_rain_2: 4166125438516978837
+      Money_rain_20: -36965684
+      Money_rain_21: -1699009873
+      Money_rain_3: -37525099177069790
+      Money_rain_4: 4000991895110423289
+      Money_rain_5: -250877368483648512
+      Money_rain_6: 1758458213
+      Money_rain_7: -151384459
+      Money_rain_8: 1041485957
+      Money_rain_9: 176986268
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
